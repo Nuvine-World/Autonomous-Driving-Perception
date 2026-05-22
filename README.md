@@ -54,4 +54,38 @@ This repository accompanies the thesis paper **"Multi-Source Information Fusion 
 
 ---
 
+## Section III – Fusion Architecture: Integration Stage
+
+| # | Title | Authors | Year | Link |
+|---|-------|---------|------|------|
+| 1 | Optimal Sensor Data Fusion Architecture for Object Detection in Adverse Weather Conditions | Pfeuffer, Andreas; Dietmayer, Klaus | 2018 | [arXiv](http://arxiv.org/abs/1807.02323) |
+| 2 | Real-time hybrid multi-sensor fusion framework for perception in autonomous vehicles | Jahromi, Babak Shahian; Tulabandhula, Theja; Cetin, Sabri | 2019 | [Sensors](https://doi.org/10.3390/s19204357) |
+| 3 | Multi-Sensor Fusion in Automated Driving: A Survey | Wang, Zhangjing; Wu, Yu; Niu, Qingqing | 2020 | [IEEE Access](https://doi.org/10.1109/ACCESS.2019.2962554) |
+| 5 | Multi-Sensor Fusion and Cooperative Perception for Autonomous Driving: A Review | Xiang, Chao et al. | 2023 | [IEEE Intelligent Transportation Systems Magazine](https://doi.org/10.1109/MITS.2023.3283864) |
+| 6 | Deep Multi-Modal Object Detection and Semantic Segmentation for Autonomous Driving: Datasets, Methods, and Challenges | Feng, Di et al. | 2021 | [IEEE Transactions on Intelligent Transportation Systems](https://doi.org/10.1109/TITS.2020.2972974) |
+| 7 | Integrating Multi-Modal Sensors: A Review of Fusion Techniques for Intelligent Vehicles | Wei, Chuheng; Qin, Ziye; Zhang, Ziyan; Wu, Guoyuan; Barth, Matthew J. | 2025 | [IEEE Intelligent Vehicles Symposium](https://doi.org/10.1109/IV64158.2025.11097396) |
+| 8 | A Review of Multi-Sensor Fusion in Autonomous Driving | Qian, Hui; Wang, Mingchen; Zhu, Maotao; Wang, Hai | 2025 | [Sensors](https://doi.org/10.3390/s25196033) |
+| 9 | Research Progress on Multi-Modal Fusion Object Detection Algorithms for Autonomous Driving: A Review | Shi, Peicheng; Yang, Li; Dong, Xinlong; Qi, Heng; Yang, Aixi | 2025 | [Computers, Materials and Continua](https://doi.org/10.32604/cmc.2025.063205) |
+| 10 | A Survey of the Multi-Sensor Fusion Object Detection Task in Autonomous Driving | Wang, Hai; Liu, Junhao; Dong, Haoran; Shao, Zheng | 2025 | [Sensors](https://doi.org/10.3390/s25092794) |
+| 11 | Emerging Trends in Autonomous Vehicle Perception: Multimodal Fusion for 3D Object Detection | Alaba, Simegnew Yihunie; Gurbuz, Ali C.; Ball, John E. | 2024 | [World Electric Vehicle Journal](https://doi.org/10.3390/wevj15010020) |
+| 12 | Survey on Image and Point-Cloud Fusion-Based Object Detection in Autonomous Vehicles | Peng, Ying et al. | 2022 | [IEEE Transactions on Intelligent Transportation Systems](https://doi.org/10.1109/TITS.2022.3206235) |
+| 13 | Multimodal Sensor Fusion in Autonomous Driving: A Deep Learning-Based Visual Perception Framework | Abdullah, Hadi et al. | 2025 | [Kashf Journal of Multidisciplinary Research](https://doi.org/10.71146/kjmr490) |
+| 14 | A Multi-Sensor Fusion System for Moving Object Detection and Tracking in Urban Driving Environments | Cho, Hyunggi; Seo, Young-Woo; Kumar, BVK Vijaya; Rajkumar, Ragunathan | 2014 | [IEEE Xplore](https://doi.org/10.1109/ICRA.2014.6907100) |
+| 15 | Sensor Fusion Methodology for Vehicle Detection | García, Fernando; Martín, David; De La Escalera, Arturo; Armingol, José María | 2017 | [IEEE Intelligent Transportation Systems Magazine](https://doi.org/10.1109/MITS.2016.2620398) |
+| 16 | Multi-modal 3D object detection in autonomous driving: A survey and taxonomy | Wang, Li; Zhang, Xinyu; Song, Ziying; Bi, Jun | 2023 | [IEEE Xplore](https://doi.org/10.1109/TIV.2023.3264658) |
+| 17 | Multi-modal sensor fusion for autonomous driving: A survey | Huang, Zhangjing and others | 2024 | [arXive](https://arxiv.org/pdf/2202.02703) |
+| 18 | Sensor Fusion Models in Autonomous Systems: A Review | Mittal, Sangeeta; Gupta, Chetna; Gupta, Varun | 2026 | [Computers, Materials and Continua](https://doi.org/10.32604/cmc.2025.071599) |
+| 19 | End-to-End Autonomous Driving: Challenges and Frontiers | Chen, Li et al. | 2024 | [IEEE Trans. Pattern Anal. Mach. Intell.](https://doi.org/10.1109/TPAMI.2024.3435937) |
+| 20 | A Survey of Autonomous Driving from a Deep Learning Perspective | Zhao, Jingyuan et al. | 2025 | [ACM Comput. Surv.](https://doi.org/10.1145/3729420) |
+| 21 | A Survey of Autonomous Driving: Common Practices and Emerging Technologies | Yurtsever, Ekim; Lambert, Jacob; Carballo, Alexander; Takeda, Kazuya | 2020 | [IEEE Access](https://doi.org/10.1109/ACCESS.2020.2983149) |
+| 22 | Transformer-Based Sensor Fusion for Autonomous Vehicles: A Comprehensive Review | Abdulmaksoud, Ahmed; Ahmed, Ryan | 2025 | [IEEE Access](https://doi.org/10.1109/ACCESS.2025.3545032) |
+| 23 | A comprehensive survey on multi-sensor information processing and fusion for BEV perception in autonomous vehicles | Ping, Peng et al. | 2026 | [Information Fusion](https://doi.org/10.1016/j.inffus.2025.103653) |
+| 24 | Deep Learning Sensor Fusion for Autonomous Vehicle Perception and Localization: A Review | Fayyad, Jamil; Jaradat, Mohammad A.; Gruyer, Dominique; Najjaran, Homayoun | 2020 | [Sensors](https://doi.org/10.3390/s20154220) |
+| 25 | Multi-Sensor Fusion and Cooperative Perception for Autonomous Driving: A Review | Xiang, Chao and Feng, Chen and Xie, Xiaopo and Shi, Botian and Lu, Hao and Lv, Yisheng and Yang, Mingchuan and Niu, Zhendong | 2023 | [IEEE Xplore](https://doi.org/10.1109/MITS.2023.3283864) |
+| 26 | Multisensor decision-level fusion network based on attention mechanism | Xu, Xu, Chengcheng and Zhao, Haiyan and Xie, Hongbin and Gao, Bingzhao | 2024 | [IEEE Xplore](10.1109/JSEN.2024.3442951) |
+| 28 | Fusion techniques of frame and event cameras in autonomous driving: A review | Shi, Peijun; Chow, Chee-Onn; Wong, Wei Ru | 2026 | [Information Fusion](https://doi.org/10.1016/j.inffus.2025.103697) |
+| 29 | A survey on imitation learning techniques for end-to-end autonomous vehicles | Le Mero, Luca; Yi, Dewei; Dianati, Mehrdad; Mouzakitis, Alexandros | 2022 | [IEEE Xplore](https://doi.org/10.1109/TITS.2022.3144867) |
+| 31 | Review of data fusion methods for real-time and multi-sensor traffic flow analysis | Kashinath, Sarvesh A. et al. | 2021 | [IEEE Xplore](https://doi.org/10.1109/ACCESS.2021.3069770) |
+| 32 | Multi-Sensor Fusion Core: A Real Time FPGA Based Sensor Fusion Architecture for Autonomous Vehicles | Ngo Duc Anh, Tran Ngoc Thinh, Huynh Phuc Nghi, Long Tan Le | 2026 | [ACM](https://doi.org/10.1007/978-981-95-4963-4_33) |
+
 ---
